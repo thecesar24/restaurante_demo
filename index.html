@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tyché Ávila | Auténtica Cocina Tradicional y Parrilla</title>
+    <meta name="description" content="En Tyché Ávila honramos la tierra con el auténtico Chuletón de la dehesa, raciones caseras abundantes y el trato familiar.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Playfair Display', serif; }
+        .bg-tyche-dark { background-color: #1a1a1a; }
+        .text-tyche-gold { color: #c4a47c; }
+        .bg-tyche-gold { background-color: #c4a47c; }
+        .bg-tyche-red { background-color: #8b0000; }
+        .menu-item-dots { flex-grow: 1; border-bottom: 1px dotted #ccc; margin: 0 10px; margin-bottom: 5px; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter text-stone-900 uppercase">
+                Tyché<span class="text-tyche-gold">Ávila</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium text-sm uppercase tracking-widest">
+                <a href="#inicio" class="hover:text-tyche-gold transition">Inicio</a>
+                <a href="#nosotros" class="hover:text-tyche-gold transition">Nosotros</a>
+                <a href="#carta" class="hover:text-tyche-gold transition">Carta</a>
+                <a href="#contacto" class="hover:text-tyche-gold transition">Contacto</a>
+            </div>
+            <a href="tel:920258502" class="bg-stone-900 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-tyche-red transition">Llamar</a>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <section id="inicio" class="relative h-screen flex items-center justify-center overflow-hidden pt-16">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=2000" 
+                 alt="Parrilla tradicional chuletón" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black/60"></div>
+        </div>
+        <div class="relative z-10 text-center px-6 max-w-5xl">
+            <h1 class="text-4xl md:text-6xl lg:text-7xl text-white mb-6 leading-tight">
+                Auténtica cocina tradicional y <span class="text-tyche-gold italic">parrilla</span> en el corazón de Ávila
+            </h1>
+            <p class="text-stone-300 text-lg md:text-xl mb-10 max-w-3xl mx-auto font-light leading-relaxed">
+                En Tyché Ávila honramos la tierra con el auténtico Chuletón de la dehesa, raciones caseras abundantes y el trato familiar que te hará sentir como en casa.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:920258502" class="bg-tyche-gold hover:bg-white hover:text-stone-900 text-white px-10 py-5 rounded-md font-bold text-lg transition-all shadow-xl uppercase tracking-widest">
+                    Reservar Mesa Ahora
+                </a>
+                <a href="#carta" class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-10 py-5 rounded-md font-bold text-lg hover:bg-white/20 transition uppercase tracking-widest">
+                    Ver Carta
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. SOBRE NOSOTROS -->
+    <section id="nosotros" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div class="space-y-6">
+                <span class="text-tyche-gold font-bold uppercase tracking-widest text-sm">— Nuestra Historia</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-stone-900">Bienvenidos a Tyché Ávila</h2>
+                <p class="text-lg text-stone-600 leading-relaxed">
+                    Bienvenidos a Tyché Ávila, tu rincón de confianza en la capital amurallada para disfrutar de la verdadera gastronomía abulense. Nacidos de la pasión por los fuegos y el respeto a la cocina tradicional, nos hemos convertido en el punto de encuentro ideal tanto para los vecinos de Ávila como para los viajeros que buscan una experiencia culinaria honesta, rica y, sobre todo, casera.
+                </p>
+                <p class="text-lg text-stone-600 leading-relaxed">
+                    Nuestra gran especialidad es la parrilla, donde seleccionamos minuciosamente las mejores carnes con Denominación de Origen para ofrecerte el legendario Chuletón de Ávila, cocinado en su punto exacto. Pero en Tyché no solo se viene a comer carne; nuestras famosas croquetas de jamón, las patatas revolconas y una gran variedad de raciones elaboradas con mimo completan una propuesta pensada para los amantes del buen comer.
+                </p>
+                <p class="text-lg text-stone-600 leading-relaxed italic border-l-4 border-tyche-gold pl-6">
+                    Sabemos que una gran comida no está completa sin un servicio a la altura. Por eso, en nuestro salón te espera un ambiente acogedor y un equipo de camareros atentos y agradables. ¡Ven con hambre, nosotros nos encargamos del resto!
+                </p>
+            </div>
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&q=80&w=1000" alt="Cocinando carne" class="rounded-lg shadow-2xl">
+                <div class="absolute -bottom-6 -left-6 bg-tyche-dark p-8 rounded-lg text-white hidden md:block">
+                    <p class="text-3xl font-bold text-tyche-gold">100%</p>
+                    <p class="text-xs uppercase tracking-tighter">Ternera de Ávila</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. CARTA DIGITAL -->
+    <section id="carta" class="py-24 bg-stone-100 px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold mb-4">Nuestra Carta</h2>
+                <div class="w-24 h-1 bg-tyche-gold mx-auto"></div>
+            </div>
+            <div id="contenedor-carta" class="grid gap-12">
+                <!-- Loading spinner -->
+                <div class="text-center py-20">
+                    <div class="inline-block animate-spin rounded-full h-8 w-8 border-b-2 border-tyche-gold"></div>
+                    <p class="mt-4 text-stone-500 uppercase text-xs tracking-widest">Cargando menú...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN RESEÑAS CON CARRUSEL -->
+    <section class="py-24 px-6 bg-stone-900 text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 italic">Lo que dicen nuestros comensales</h2>
+                <div class="flex justify-center items-center gap-2 mb-2">
+                    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12.48 10.92v3.28h7.84c-.24 1.84-2.21 5.42-7.84 5.42-4.84 0-8.77-4.04-8.77-9s3.93-9 8.77-9c2.76 0 4.61 1.17 5.66 2.18l2.59-2.5c-1.66-1.55-3.82-2.5-8.25-2.5C5.48 0 0 5.48 0 12s5.48 12 12.48 12c7.31 0 12.16-5.14 12.16-12.36 0-.83-.09-1.47-.2-2.09h-11.96z"/>
+                    </svg>
+                    <span class="text-stone-400 tracking-widest uppercase text-sm">Opiniones en Google</span>
+                </div>
+                <div class="flex justify-center text-amber-400 text-xl">
+                    ★★★★★ <span class="ml-2 text-white text-sm font-bold">4.9/5</span>
+                </div>
+            </div>
+            <div class="swiper mySwiper pb-12">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide h-auto">
+                        <div class="bg-stone-800 p-8 rounded-2xl border border-stone-700 h-full flex flex-col justify-between hover:border-tyche-gold transition-colors">
+                            <div>
+                                <div class="text-tyche-gold mb-4">★★★★★</div>
+                                <p class="text-stone-300 italic leading-relaxed">"La comida estaba espectacular, sobre todo el chuletón y las croquetas de jamón que es lo que nosotras pedimos. Tienen un menú excelente..."</p>
+                            </div>
+                            <div class="mt-8 flex items-center gap-3">
+                                <div class="w-10 h-10 bg-tyche-gold rounded-full flex items-center justify-center text-stone-900 font-bold">R</div>
+                                <div>
+                                    <p class="font-bold text-white">Rocio Fernandez Rubio</p>
+                                    <p class="text-xs text-stone-500">Reseña de Google</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide h-auto">
+                        <div class="bg-stone-800 p-8 rounded-2xl border border-stone-700 h-full flex flex-col justify-between hover:border-tyche-gold transition-colors">
+                            <div>
+                                <div class="text-tyche-gold mb-4">★★★★★</div>
+                                <p class="text-stone-300 italic leading-relaxed">"Espectacular el menú para 2 personas típico de Ávila. Somos deportistas de muy buen comer y aún así el chuletón nos derrotó. Calidad increíble."</p>
+                            </div>
+                            <div class="mt-8 flex items-center gap-3">
+                                <div class="w-10 h-10 bg-tyche-gold rounded-full flex items-center justify-center text-stone-900 font-bold">A</div>
+                                <div>
+                                    <p class="font-bold text-white">Andrea Baltanás</p>
+                                    <p class="text-xs text-stone-500">Reseña de Google</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide h-auto">
+                        <div class="bg-stone-800 p-8 rounded-2xl border border-stone-700 h-full flex flex-col justify-between hover:border-tyche-gold transition-colors">
+                            <div>
+                                <div class="text-tyche-gold mb-4">★★★★★</div>
+                                <p class="text-stone-300 italic leading-relaxed">"Una experiencia maravillosa: la comida rica, casera, cantidad y calidad. Los camareros atentos, agradables... Volveremos seguro."</p>
+                            </div>
+                            <div class="mt-8 flex items-center gap-3">
+                                <div class="w-10 h-10 bg-tyche-gold rounded-full flex items-center justify-center text-stone-900 font-bold">L</div>
+                                <div>
+                                    <p class="font-bold text-white">Laura Collado</p>
+                                    <p class="text-xs text-stone-500">Reseña de Google</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide h-auto">
+                        <div class="bg-stone-800 p-8 rounded-2xl border border-stone-700 h-full flex flex-col justify-between hover:border-tyche-gold transition-colors">
+                            <div>
+                                <div class="text-tyche-gold mb-4">★★★★★</div>
+                                <p class="text-stone-300 italic leading-relaxed">"El mejor chuletón que he probado en Ávila. El trato de los camareros es de diez, te hacen sentir como en casa desde que entras."</p>
+                            </div>
+                            <div class="mt-8 flex items-center gap-3">
+                                <div class="w-10 h-10 bg-tyche-gold rounded-full flex items-center justify-center text-stone-900 font-bold">J</div>
+                                <div>
+                                    <p class="font-bold text-white">Juan Manuel S.</p>
+                                    <p class="text-xs text-stone-500">Reseña de Google</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+            <div class="text-center mt-8">
+                <a href="https://www.google.com/search?client=opera-gx&sca_esv=c002384ed01e5123&cs=1&sxsrf=ANbL-n6EUGHU4lDjZGtQHj64dsmSipfUAw:1779315126403&q=TYCHÉ+ÁVILA+Reseñas&rflfq=1&num=20&stick=H4sIAAAAAAAAAONgkxI2MjIyMTUwtTAzMTMwMzA2NrMw3cDI-IpRLCTS2eNwp8LhxjBPH0eFoNTi1MMbE4sXseKQAACJwjobTAAAAA&rldimm=2224505864606033685&tbm=lcl&hs=NWl&hl=es-ES&sa=X&ved=2ahUKEwiE8bSw8ciUAxU1VKQEHW5IKR0Q9fQKegQIExAG#lkt=LocalPoiReviews" class="inline-flex items-center gap-2 text-tyche-gold border border-tyche-gold/30 px-6 py-2 rounded-full hover:bg-tyche-gold hover:text-stone-900 transition-all text-sm uppercase font-bold tracking-widest">
+                    Ver más reseñas en Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CONTACTO Y PIE -->
+    <section id="contacto" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16">
+            <div class="space-y-8">
+                <h2 class="text-4xl font-bold text-stone-900">¡Te Esperamos en Tyché Ávila!</h2>
+                <p class="text-lg text-stone-600">Asegura tu mesa y vive la experiencia de nuestra parrilla tradicional. Las plazas suelen llenarse rápido en fines de semana y festivos.</p>
+                <div class="space-y-6">
+                    <a href="tel:920258502" class="flex items-center gap-4 text-2xl font-bold text-tyche-red hover:scale-105 transition-transform origin-left">
+                        <span class="bg-tyche-red text-white p-3 rounded-full">📞</span>
+                        920 25 85 02
+                    </a>
+                    <div class="flex items-start gap-4 text-stone-700">
+                        <span class="bg-stone-100 p-3 rounded-full">📍</span>
+                        <p class="text-lg">Av. Portugal, 05001 Ávila, España.</p>
+                    </div>
+                    <div class="flex items-start gap-4 text-stone-700">
+                        <span class="bg-stone-100 p-3 rounded-full">⏰</span>
+                        <div>
+                            <p class="font-bold">Lunes a Domingo</p>
+                            <p>Almuerzos: 12:30 a 17:00</p>
+                            <p>Cenas: 20:00 a 00:00</p>
+                            <p class="text-sm text-stone-500 mt-2 italic">(Cocina abierta hasta 16:30 y 23:30)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="h-[450px] w-full rounded-xl overflow-hidden shadow-inner bg-stone-200 relative">
+                <iframe title="Ubicación de Tyché Ávila en Google Maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3645.4986374620375!2d-4.696491687980089!3d40.65745994083277!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd40f37b3e7ea2cd%3A0x1edf084c449da715!2zVFlDSMOJIMOBVklMQQ!5e1!3m2!1ses!2ses!4v1779359421805!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-block">
+                <h3>Horario de Apertura</h3>
+                <p><strong>Lunes a Domingo:</strong></p>
+                <p>Almuerzos: 12:30 a 17:00</p>
+                <p>Cenas: 20:00 a 00:00</p>
+                <p class="footer-note">* Cocina abierta hasta las 16:30 y 23:30</p>
+            </div>
+            <div class="footer-block">
+                <h3>Reservas y Contacto</h3>
+                <p>📍 Av. Portugal, 05001 Ávila</p>
+                <p>📞 <a href="tel:920258502" class="footer-phone">920 25 85 02</a></p>
+                <a href="tel:920258502" class="footer-btn">Llamar para Reservar</a>
+            </div>
+        </div>
+        <div class="footer-credits">
+            <p>&copy; 2026 Tyché Ávila. Todos los derechos reservados.</p>
+            <p>Diseñado y programado con <span>&hearts;</span> por <a href="https://github.com/thecesar24" target="_blank" rel="noopener noreferrer">César Pérez</a></p>
+        </div>
+    </footer>
+
+    <div class="fixed bottom-6 right-6 z-50 md:hidden">
+        <a href="tel:920258502" class="bg-tyche-red text-white h-16 w-16 rounded-full shadow-2xl flex items-center justify-center animate-pulse">
+            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        </a>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            new Swiper(".mySwiper", {
+                slidesPerView: 1,
+                spaceBetween: 20,
+                loop: true,
+                autoplay: { delay: 4000, disableOnInteraction: false },
+                pagination: { el: ".swiper-pagination", clickable: true },
+                breakpoints: {
+                    640: { slidesPerView: 2, spaceBetween: 20 },
+                    1024: { slidesPerView: 3, spaceBetween: 30 },
+                },
+            });
+            cargarCarta();
+        });
+
+        async function cargarCarta() {
+            const contenedor = document.getElementById('contenedor-carta');
+            const SHEET_ID = '1BZfHrpP1cRsgQCub3_8xbGLsgVkwagOwT-rYSbk8fUw'; 
+            const URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:json`;
+
+            try {
+                const res = await fetch(URL);
+                const text = await res.text();
+                const json = JSON.parse(text.substring(text.indexOf('{'), text.lastIndexOf('}') + 1));
+                const filas = json.table.rows;
+                
+                const menuData = filas.map(f => ({
+                    cat: f.c[0]?.v || 'Otros',
+                    nom: f.c[1]?.v || '',
+                    pre: f.c[2]?.v || 0
+                })).filter(i => i.nom !== '');
+
+                const agrupado = menuData.reduce((acc, item) => {
+                    (acc[item.cat] = acc[item.cat] || []).push(item);
+                    return acc;
+                }, {});
+
+                let finalHtml = '';
+                let menusHtml = '';
+                let postresHtml = '';
+                let menuCount = 0;
+
+                for (const categoria in agrupado) {
+                    const catLower = categoria.toLowerCase();
+
+                    if (catLower.includes('menú')) {
+                        menuCount++;
+                        const menuInfo = agrupado[categoria][0];
+                        const precio = typeof menuInfo.pre === 'number' ? menuInfo.pre.toFixed(2).replace('.', ',') : menuInfo.pre;
+                        const borderColor = categoria.includes('Degustación') ? 'border-stone-900' : 'border-tyche-gold';
+                        menusHtml += `
+                            <div class="border-2 ${borderColor} p-6 rounded-lg bg-white">
+                                <h4 class="font-bold text-xl mb-4">${categoria}</h4>
+                                <p class="text-sm text-stone-600 mb-4">${menuInfo.nom}</p>
+                                <p class="text-2xl font-bold text-stone-900">${precio} € ${categoria.includes('Degustación') ? '<span class="text-xs font-normal text-stone-500">(Total 2 personas)</span>' : ''}</p>
+                            </div>
+                        `;
+                    } else if (catLower.includes('postres')) {
+                        postresHtml += `<div class="text-center bg-stone-200/50 p-10 rounded-xl">`;
+                        postresHtml += `<h3 class="text-2xl font-bold text-stone-900 mb-8 uppercase tracking-widest italic">${categoria}</h3>`;
+                        postresHtml += `<div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">`;
+                        agrupado[categoria].forEach(p => {
+                            const precio = typeof p.pre === 'number' ? p.pre.toFixed(2).replace('.', ',') : p.pre;
+                            postresHtml += `<div><p class="font-bold">${p.nom}</p><p class="text-stone-600">${precio} €</p></div>`;
+                        });
+                        postresHtml += `</div></div>`;
+                    } else if (catLower.includes('parrilla') || catLower.includes('carnes')) {
+                        finalHtml += `<div class="bg-stone-900 text-white p-8 rounded-xl shadow-xl">`;
+                        finalHtml += `<h3 class="text-2xl font-bold text-tyche-gold border-b border-stone-700 pb-2 mb-6 uppercase tracking-widest">${categoria}</h3>`;
+                        finalHtml += `<div class="grid gap-6">`;
+                        agrupado[categoria].forEach(p => {
+                            const precio = typeof p.pre === 'number' ? p.pre.toFixed(2).replace('.', ',') : p.pre;
+                            let nombre = p.nom;
+                            let descripcion = '';
+                            if (nombre.includes('(')) {
+                                const parts = nombre.split('(');
+                                nombre = parts[0].trim();
+                                descripcion = `(${parts[1]}`;
+                            }
+
+                            if (descripcion) {
+                                finalHtml += `
+                                    <div class="flex justify-between items-start">
+                                        <div>
+                                            <p class="text-lg font-bold">${nombre}</p>
+                                            <p class="text-xs text-stone-400">${descripcion}</p>
+                                        </div>
+                                        <span class="text-tyche-gold font-bold">${precio} €</span>
+                                    </div>`;
+                            } else {
+                                finalHtml += `
+                                    <div class="flex justify-between items-end">
+                                        <span>${nombre}</span>
+                                        <div class="menu-item-dots !border-stone-700"></div>
+                                        <span class="font-bold">${precio} €</span>
+                                    </div>`;
+                            }
+                        });
+                        finalHtml += `</div></div>`;
+                    } else {
+                        finalHtml += `<div>`;
+                        finalHtml += `<h3 class="text-2xl font-bold text-tyche-red border-b border-stone-300 pb-2 mb-6 uppercase tracking-widest">${categoria}</h3>`;
+                        finalHtml += `<div class="grid gap-4">`;
+                        agrupado[categoria].forEach(p => {
+                            const precio = typeof p.pre === 'number' ? p.pre.toFixed(2).replace('.', ',') : p.pre;
+                            finalHtml += `
+                                <div class="flex justify-between items-end">
+                                    <span>${p.nom}</span>
+                                    <div class="menu-item-dots"></div>
+                                    <span class="font-bold">${precio} €</span>
+                                </div>`;
+                        });
+                        finalHtml += `</div></div>`;
+                    }
+                }
+
+                if (menusHtml) {
+                    finalHtml += `<div class="grid ${menuCount > 1 ? 'md:grid-cols-2' : ''} gap-8">${menusHtml}</div>`;
+                }
+                if (postresHtml) {
+                    finalHtml += postresHtml;
+                }
+
+                contenedor.innerHTML = finalHtml;
+            } catch (e) {
+                console.error("Error cargando carta:", e);
+                contenedor.innerHTML = '<p class="text-center text-stone-500">No se pudo cargar la carta en este momento. Por favor, disculpe las molestias.</p>';
+            }
+        }
+    </script>
+    <style>
+        .swiper-pagination-bullet { background: #fff !important; opacity: 0.3; }
+        .swiper-pagination-bullet-active { background: #c4a47c !important; opacity: 1; }
+        .main-footer { background-color: #1a1a1a; color: #ffffff; padding: 60px 20px 20px 20px; font-family: 'Inter', sans-serif; }
+        .footer-container { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-around; gap: 40px; padding-bottom: 40px; }
+        .footer-block { flex: 1; min-width: 280px; text-align: center; }
+        .footer-block h3 { font-family: 'Playfair Display', serif; color: #c4a47c; font-size: 22px; margin-bottom: 20px; }
+        .footer-block p { font-size: 16px; color: #cccccc; line-height: 1.6; margin: 8px 0; }
+        .footer-note { font-size: 13px !important; color: #888888 !important; font-style: italic; }
+        .footer-phone { color: #ffffff; text-decoration: none; font-weight: bold; }
+        .footer-btn { display: inline-block; background-color: #8b0000; color: #ffffff; text-decoration: none; padding: 12px 25px; border-radius: 4px; margin-top: 15px; font-weight: 600; transition: background 0.3s ease; }
+        .footer-btn:hover { background-color: #a82513; }
+        .footer-credits { text-align: center; border-top: 1px solid #333333; padding-top: 20px; font-size: 14px; color: #777777; }
+        .footer-credits span { color: #8b0000; }
+        .footer-credits a { color: #ffffff; text-decoration: none; font-weight: 500; }
+        .footer-credits a:hover { color: #c4a47c; text-decoration: underline; }
+    </style>
+</body>
+</html>
